@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Newsreader:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap');
+
+:root {
+  font-family: 'Newsreader', 'Georgia', serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --page: #fdfcf7;
+  --page-ink: #1c1b19;
+  --ink-muted: #6b645b;
+  --accent: #1f3d7a;
+  --grid-strong: #000000;
+  --grid-border: #c6bfae;
+  --highlight: #f2efe4;
+  --panel-border: #ded8cb;
+  --panel-shadow: rgba(26, 24, 21, 0.08);
+  --warning: #c9342b;
+  --focus-ring: #183369;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--page);
+  background-image:
+    linear-gradient(90deg, rgba(0, 0, 0, 0.02) 1px, transparent 1px),
+    linear-gradient(180deg, rgba(0, 0, 0, 0.015) 1px, transparent 1px);
+  background-size: 24px 24px, 24px 24px;
+  color: var(--page-ink);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button {
+  font-family: inherit;
+  border: 1px solid var(--panel-border);
+  border-radius: 0.4rem;
+  padding: 0.45rem 0.9rem;
+  font-weight: 500;
+  background: #fff;
+  color: var(--page-ink);
+  cursor: pointer;
+  transition: background 120ms ease, color 120ms ease, border-color 120ms ease;
+}
+
+button:hover:not(:disabled) {
+  background: var(--highlight);
+  border-color: var(--accent);
+}
+
+button:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+code {
+  font-family: 'Space Mono', Menlo, Consolas, monospace;
+}

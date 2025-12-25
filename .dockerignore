@@ -1,0 +1,8 @@
+.git
+**/__pycache__
+**/*.pyc
+backend/.venv
+frontend/node_modules
+frontend/.vite
+backend/.pytest_cache
+frontend/dist
